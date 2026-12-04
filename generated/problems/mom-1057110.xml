@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1057110">
+<statement>
+<image width="33%" pi:generated="problems/images/mom-1057110-1.png"/><p>
+Suppose a = 5 and b = 8. Calculate:</p>
+<p>
+c = <fillin characters="20"/></p>
+<p>
+A = <fillin characters="20"/> degrees</p>
+<p>
+B = <fillin characters="20"/> degrees</p>
+<p>
+Round all answers to one decimal place. Give angles in <em>degrees</em>.
+</p>
+</statement>
+<answer>
+<p><ul><li>9.4</li><li>32.0</li><li>58.0</li></ul></p>
+</answer>
+<solution><p>First calculate the length of the other leg.</p>
+<p><m>\displaystyle{c}^{{2}}={5}^{{2}}+{8}^{{2}}</m>.</p>
+<p>
+  <m>\displaystyle{c}^{{2}}={25}+{64}</m>.</p>
+<p>
+  <m>\displaystyle{c}^{{2}}={89}</m>.</p>
+<p>
+  <m>\displaystyle{c}=\sqrt{{{89}}}</m>.</p>
+<p>
+  <m>\displaystyle{c}\approx{9.4339811320566}</m>.</p>
+<p>
+  <m>\displaystyle{c}\approx{9.4}</m>.</p>
+<p>For angle A</p>
+<p>
+  <m>\displaystyle{\arctan{{\left(\frac{{5}}{{8}}\right)}}}\approx{32.005383208083}\approx{32}</m></p>
+<p>For angle B</p>
+<p>
+  <m>\displaystyle{B}={180}^{\circ}-{90}^{\circ}-{32.005383208083}^{\circ}\approx{57.994616791916}\approx{58}</m>.</p>
+</solution>
+</myopenmath>

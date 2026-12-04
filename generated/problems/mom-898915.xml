@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="898915">
+<statement>
+<p>Angela can shovel the snow from her driveway in 3.00 hours. When Franklin joins her, the driveway can be finished in just 54 minutes.</p>
+<p>Working alone, Franklin can shovel the driveway in <fillin characters="6"/> minutes. Round your answer to the nearest minute.</p>
+
+</statement>
+<answer>
+<p><ul><li>77</li></ul></p>
+</answer>
+<solution><p>First we convert units to minutes. 3.00 hours is <m>\displaystyle{3.00}\ \text{ hours}\cdot\frac{{{60}\ \text{ minutes}}}{{\text{hour}}}={180}</m> minutes.</p>
+<p>The joint rate is <m>\displaystyle\frac{{{1}\ \text{ driveway}}}{{{180}\ \text{ min}}}+\frac{{{1}\ \text{ driveway}}}{{{h}\ \text{ min}}}=\frac{{{1}\ \text{ driveway}}}{{{54}\ \text{ min}}}</m></p>
+<p>
+  <m>\displaystyle\frac{{{1}\ \text{ driveway}}}{{{h}\ \text{ min}}}=\frac{{{1}\ \text{ driveway}}}{{{54}\ \text{ min}}}-\frac{{{1}\ \text{ driveway}}}{{{180}\ \text{ min}}}</m></p>
+<p>
+  <m>\displaystyle\frac{{{1}\ \text{ driveway}}}{{{h}\ \text{ min}}}=\frac{{{0.012962962962963}\ \text{ driveway}}}{{\text{min}}}</m></p>
+<p>
+  <m>\displaystyle{h}=\frac{{1}}{{0.012962962962963}}\ \text{ min}</m></p>
+<p>
+  <m>\displaystyle{h}={77}\ \text{ min}</m></p></solution>
+</myopenmath>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1547568">
+<statement>
+<p>Calculate the following and round using sigfigs.</p>
+<p><m>\displaystyle{6.8}\cdot{4.2}+{5.6}\cdot{1.1}=</m> <fillin characters="5"/> </p>
+
+
+</statement>
+<answer>
+<p><ul><li>35</li></ul></p>
+</answer>
+<solution><p>All the initial numbers have 2 sigfigs so the multiplication maintains 2 sigfigs. Thus 28.56 is precise to units and 6.16 is precise to tenths, so after addition we round to units. This gives <m>\displaystyle{35}</m>.</p></solution>
+</myopenmath>

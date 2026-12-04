@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1553006">
+<statement>
+<p>A subscription plan for a GPS tracking device costs <dollar/>11.95 per month plus <dollar/>0.10 per location ping (sent once every 10 minutes). What is the monthly charge if the device was used for 3 hours and 7 minutes? <fillin characters="6"/></p>
+
+
+</statement>
+<answer>
+<p><ul><li><dollar/>13.75</li></ul></p>
+</answer>
+<solution><p>First, we need to know how many pings are sent in 3 hours and 7 minutes. This is a total of <m>\displaystyle{3}\cdot{60}+{7}={187}</m> minutes. This is <m>\displaystyle\frac{{187}}{{10}}={18.7}</m> 10 minute periods. Any time past the last 10 minute segment does not generate another ping so only 18 pings will be sent.</p>
+<p>Thus the cost is <m>\displaystyle\${11.95}+\${0.10}{\left({18}\right)}=\${13.75}</m>.</p></solution>
+</myopenmath>

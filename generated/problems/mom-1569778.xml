@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1569778">
+<statement>
+<p>A manufacturer has just announced their new snowboard. The accounting department has determined that the cost to manufacturer the snowboard is <m>\displaystyle{c}={33.75}{n}+{40256}</m>, where <m>\displaystyle{n}</m> is the number of units manufactured and <m>\displaystyle{c}</m> is the resulting cost. The revenue equation is <m>\displaystyle{c}={96.65}{n}</m>.  What is the break even point? <fillin characters="5"/></p>
+
+</statement>
+<answer>
+<p><ul><li><m>\displaystyle{\left({640},{61856}\right)}</m></li></ul></p>
+</answer>
+<solution><p>The equations are already written for us, so we just need to solve the system. We can use substitution.</p>
+<p>
+Substitute the expression <m>\displaystyle{33.75}{n}+{40256}</m> from the first equation into the second equation and solve for <m>\displaystyle{n}</m>.</p>
+<p>
+<m>\displaystyle{33.75}{n}+{40256}={96.65}{n}</m></p>
+<p>
+<m>\displaystyle{40256}={62.9}{n}</m></p>
+<p>
+<m>\displaystyle{n}={640}</m></p>
+<p>
+Now solve for c</p>
+<p>
+<m>\displaystyle{c}={96.65}\cdot{640}={61856}</m></p></solution>
+</myopenmath>

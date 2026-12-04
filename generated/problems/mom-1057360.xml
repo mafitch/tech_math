@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1057360">
+<statement>
+<p>
+A 36-foot tree casts a 16-foot shadow. Find the measure of the angle of elevation to the sun to the nearest degree.</p>
+<p>
+Angle of elevation is <fillin characters="4"/> degrees.</p>
+<p>   
+</p>
+</statement>
+<answer>
+<p><ul><li>66</li></ul></p>
+</answer>
+<solution><p>The tree and its shadow form the legs of a right triangle, so we can calculate the angle using an inverse tangent.</p>
+<p>
+  <m>\displaystyle{\tan{{\left(\theta\right)}}}=\frac{{36}}{{16}}</m></p>
+<p>
+  <m>\displaystyle\theta={\arctan{{\left(\frac{{36}}{{16}}\right)}}}</m></p>
+<p>
+  <m>\displaystyle\theta={66.037511025422}</m></p>
+<p>
+  <m>\displaystyle\theta\approx{66}</m></p></solution>
+</myopenmath>

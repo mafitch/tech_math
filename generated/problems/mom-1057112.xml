@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1057112">
+<statement>
+<image width="33%" pi:generated="problems/images/mom-1057112-1.png"/><p>
+Suppose a = 11 and A = 50 degrees. Calculate:</p>
+<p>
+<m>\displaystyle{b}\approx</m> <fillin characters="4"/></p>
+<p>
+<m>\displaystyle{c}\approx</m> <fillin characters="4"/></p>
+<p>
+<m>\displaystyle{B}\approx</m> <fillin characters="4"/> degrees</p>
+<p>
+Round all answers to one decimal place.  Give angles in <em>degrees</em>
+</p>
+</statement>
+<answer>
+<p><ul><li>9.2</li><li>14.4</li><li>40.0</li></ul></p>
+</answer>
+<solution><p>First calculate the length of the other leg.</p>
+<p>For the length of the other leg,</p>
+<p>
+  <m>\displaystyle{\tan{{\left({50}\right)}}}=\frac{{11}}{{b}}</m>.</p>
+<p>
+  <m>\displaystyle{b}=\frac{{11}}{{\tan{{\left({50}\right)}}}}</m>.</p>
+<p>
+  <m>\displaystyle{b}\approx{9.2300959429501}\approx{9.2}</m>.</p>
+<p>For the third side</p>
+<p>
+  <m>\displaystyle{c}^{{2}}={11}^{{2}}+{9.2300959429501}^{{2}}</m>.</p>
+<p>
+  <m>\displaystyle{c}^{{2}}={121}+{85.194671116064}</m>.</p>
+<p>
+  <m>\displaystyle{c}^{{2}}={206.19467111606}</m>.</p>
+<p>
+  <m>\displaystyle{c}=\sqrt{{{206.19467111606}}}</m>.</p>
+<p>
+  <m>\displaystyle{c}\approx{14.359480182655}\approx{14.4}</m>.</p>
+<p>For angle B</p>
+<p>
+  <m>\displaystyle{B}={180}^{\circ}-{90}^{\circ}-{50}^{\circ}\approx{40}^{\circ}</m></p>
+</solution>
+</myopenmath>

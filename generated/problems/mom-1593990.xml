@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1593990">
+<statement>
+<p>Consider the radioactive decay model for Barium-133: <m>\displaystyle{A}={33.9}{\left(\frac{{1}}{{2}}\right)}^{{{t}{/}{10.74}}}</m></p>
+<p>
+  where <m>\displaystyle{t}</m> is in units of years.</p>
+<p>What is the initial amount? <fillin characters="6"/></p>
+<p>
+  What is the annual percent increase or decrease? <fillin characters="6"/></p>
+<p>Use 365 days/year, 8760 hours per year, and 525600 minutes per year.</p>
+
+
+</statement>
+<answer>
+<p><ul><li>33.9</li><li>6.2500302334311</li></ul></p>
+</answer>
+<solution><p>The initial amount is the coefficient in front, because when <m>\displaystyle{t}={0}</m> the second factor is just one. So the initial amount is 33.9.</p>
+<p>To obtain the <em>annual</em> percent decrease, we need to convert the units to years. 10.74 years is <m>\displaystyle\frac{{10.74}}{{1}}={10.74}</m> years.</p>
+<p>Next we need to convert to the form <m>\displaystyle{\left({1}+{p}\right)}^{{t}}</m>. We can do this by expanding <m>\displaystyle{\left(\frac{{1}}{{2}}\right)}^{{\frac{{t}}{{10.74}}}}={\left({\left(\frac{{1}}{{2}}\right)}^{{\frac{{1}}{{10.74}}}}\right)}^{{t}}={0.93749969766569}^{{t}}</m>. Now we can calculate the percent decrease as <m>\displaystyle{1}-{0.93749969766569}={0.062500302334311}</m>. Converting to percent this is <m>\displaystyle{100}{\left({0.062500302334311}\right)}={6.2500302334311}\%</m>.</p></solution>
+</myopenmath>

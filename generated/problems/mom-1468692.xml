@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1468692">
+<statement>
+<p>Solve this system of equations using substitution.</p>
+<p><m>\displaystyle-{9}{x}+{9}{y}={45}</m> </p>
+<p>
+  <m>\displaystyle{6}{x}-{y}=-{25}</m></p>
+<p><fillin characters="8"/></p>
+
+</statement>
+<answer>
+<p><ul><li><m>\displaystyle{\left(-{4},{1}\right)}</m></li></ul></p>
+</answer>
+<solution><p>We chose (for no special reason) to solve the first equation for <m>\displaystyle{x}</m>.</p>
+<p><m>\displaystyle-{9}{x}+{9}{y}={45}</m></p>
+<p><m>\displaystyle-{9}{x}={45}-{\left({9}{y}\right)}</m></p>
+<p><m>\displaystyle{x}=\frac{{{45}-{\left({9}{y}\right)}}}{{-{{9}}}}</m></p>
+<p>Then we can substitute this into the second equation.</p>
+<p><m>\displaystyle{6}{\left(\frac{{{45}-{\left({9}{y}\right)}}}{{-{{9}}}}\right)}+-{1}{y}=-{25}</m></p>
+<p><m>\displaystyle\frac{{6}}{{-{{9}}}}\cdot{\left({45}\right)}-\frac{{6}}{{-{{9}}}}{\left({9}\right)}{y}+-{1}{y}=-{25}</m></p>
+<p><m>\displaystyle-{30}-{\left({6}\right)}{y}+-{1}{y}=-{25}</m></p>
+<p><m>\displaystyle{6}{y}+{\left(-{1}\right)}{y}=-{25}--{30}</m></p>
+<p><m>\displaystyle{6}{y}+{\left(-{1}\right)}{y}={5}</m></p>
+<p><m>\displaystyle{\left({6}+{\left(-{1}\right)}\right)}{y}={5}</m></p>
+<p><m>\displaystyle{5}{y}={5}</m></p>
+<p><m>\displaystyle{y}=\frac{{5}}{{5}}</m></p>
+<p><m>\displaystyle{y}={1}</m></p>
+<p>Finally we can substitute this y value into the first equation to solve for x.</p>
+<p><m>\displaystyle-{9}{x}+{9}{\left({1}\right)}={45}</m></p>
+<p><m>\displaystyle-{9}{x}+{\left({9}\right)}={45}</m></p>
+<p><m>\displaystyle-{9}{x}={45}-{\left({9}\right)}</m></p>
+<p><m>\displaystyle-{9}{x}={36}</m></p>
+<p><m>\displaystyle{x}=\frac{{36}}{{-{{9}}}}</m></p>
+<p><m>\displaystyle{x}=-{4}</m></p>
+<p>Thus the answer is <m>\displaystyle{\left(-{4},{1}\right)}</m>.</p>
+</solution>
+</myopenmath>

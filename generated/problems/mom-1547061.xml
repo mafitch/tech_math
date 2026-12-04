@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1547061">
+<statement>
+<p>Torque is used to measure how tight a bolt is. The unit is foot-pounds (ft-lbs). For example 5 ft-lbs is the tightness obtained by putting 5 lbs (weight) at the end of a one foot long wrench.</p>
+<p>Guido decides to experiment with torque by hanging from a wrench. If Guido weighs 68 lbs and hangs on the wrench 14 inches from the center of the bolt, what torque is generated? <fillin characters="5"/></p>
+<p>Because this is an experiment, round according to the rules for measurement.</p>
+<p>Guido realizes that his hand is 2.5 inches wide, and he might not be putting his weight in the exact center of his hand on the wrench. If the center of his hand is 14 inches from the center of the bolt, what is the expected torque if his weight is all on the side of his hand closest to the bolt? <fillin characters="5"/></p>
+<p>
+  What if his weight is all on the side of his hand farthest from the bolt? <fillin characters="5"/></p>
+<p>If the torque produced from the center of his hand is the correct one, what is the greatest possible error? (Use your calculations above) <fillin characters="5"/></p>
+
+</statement>
+<answer>
+<p><ul><li>79</li><li>72</li><li>86</li><li>7.0</li></ul></p>
+</answer>
+<solution><p>Guido generates <m>\displaystyle{\left({68}\right)}{\left({14}\text{in}\right)}\frac{{{1}\ \text{ ft}}}{{{12}\ \text{ in}}}={79.333333333333}\approx{79}</m> ft-lbs.</p>
+<p>If his weight is all closest to the bolt, then it is 1.25 inches closer to the bolt so the torque is <m>\displaystyle{\left({68}\right)}{\left({14}-{1.25}\text{in}\right)}\frac{{{1}\ \text{ ft}}}{{{12}\ \text{ in}}}={72.25}\approx{72}</m></p>
+<p>If his weight is all furthest from the bolt, then it is 1.25 inches further from the bolt so the torque is <m>\displaystyle{\left({68}\right)}{\left({14}+{1.25}\text{in}\right)}\frac{{{1}\ \text{ ft}}}{{{12}\ \text{ in}}}={86.416666666667}\approx{86}</m></p>
+<p>The greatest possible error in his torque estimate is the difference between the center (where he wants it) to the sides of his hand. They are the same distance (1.25 in away from center), so the greatest possible error is <m>\displaystyle{79}-{72}={7}</m>.</p></solution>
+</myopenmath>

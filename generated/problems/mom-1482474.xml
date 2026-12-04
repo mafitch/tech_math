@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1482474">
+<statement>
+<p>A box contains 9 identical glass spheres that are used to make snow globes. The spheres are tightly packed, as shown below.</p>
+<image width="54%" pi:generated="problems/images/mom-1482474-1"/>
+<p>What is the total volume, in cubic inches, of all 9 spheres? <fillin characters="6"/>  cubic inches</p>
+<p>If a styrofoam inset is made to fill the area between the box and the spheres, what is the volume of foam needed? <fillin characters="6"/> </p>
+
+</statement>
+<answer>
+<p><ul><li>300</li><li>270</li></ul></p>
+</answer>
+<solution><p>The volume of a sphere is <m>\displaystyle\frac{{4}}{{3}}\pi{r}^{{3}}</m>. We notice that 3 spheres have a length of 12 in. This means that each sphere has <m>\displaystyle\frac{{12}}{{3}}={4}</m> in diameter or a radius of 2 in. The total volume of the 9 spheres is</p>
+<p>
+  <m>\displaystyle{9}{\left(\frac{{{4}\pi}}{{3}}{2}^{{3}}\right)}={301.59289474462}\approx{300}</m>.</p>
+<p>The box is just wide enough for 3 spheres so it is 3 diameters or 6 radii long in two directions. It is just tall enough for one sphere so it is one diameter or 2 radii tall. Thus its volume is</p>
+<p>
+  <m>\displaystyle{\left({2}{2}\right)}{\left({6}{2}\right)}{\left({6}{2}\right)}={576}</m>.</p>
+<p>The area to fill is the difference of these two</p>
+<p>
+  <m>\displaystyle{576}-{301.59289474462}={274.40710525538}\approx{270}</m>.</p></solution>
+</myopenmath>

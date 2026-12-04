@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1573094">
+<statement>
+<image width="48%" pi:generated="problems/images/mom-1573094-1.png"/>
+<p>What is the area of the figure above? <fillin characters="5"/></p>
+
+
+</statement>
+<answer>
+<p><ul><li>1,300</li></ul></p>
+</answer>
+<solution><p>This is a rectangle with a semi-circle on top of it.</p>
+<p>The area of the rectangle is <m>\displaystyle{29}\times{32}={928}</m>.</p>
+<p>The area of the semi-circle is <m>\displaystyle\frac{{1}}{{2}}{\left(\pi{\left(\frac{{29}}{{2}}\right)}^{{2}}\right)}={330.25992770863}</m> because the width is the diameter.</p>
+<p>The total area is <m>\displaystyle{928}+{330.25992770863}={1258.2599277086}\approx{1300}</m>.</p></solution>
+</myopenmath>

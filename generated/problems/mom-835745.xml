@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="835745">
+<statement>
+<image width="58%" pi:generated="problems/images/mom-835745-1.png"/>
+<p><m>\displaystyle{b}=</m> <fillin characters="7"/>
+  </p>
+<p>Round to 2 decimal places.</p>
+
+
+</statement>
+<answer>
+<p><ul><li>165.11</li></ul></p>
+</answer>
+<solution><p>We want to know the length of a side opposite a known angle. The law of sines could help. However, we do not yet know the angle across from the known side.</p>
+<p>We calculate that using the known measures of the other two angles. <m>\displaystyle{180}^{\circ}-{83}^{\circ}-{45}^{\circ}={52}^{\circ}</m>.</p>
+<p>Now we can use law of sines to calculate the desired side length.</p>
+<p>
+  <m>\displaystyle\frac{{\sin{{\left({45}^{\circ}\right)}}}}{{b}}=\frac{{\sin{{\left({52}^{\circ}\right)}}}}{{184}}</m>.</p>
+<p>
+  <m>\displaystyle{184}{\sin{{\left({45}^{\circ}\right)}}}={b}{\sin{{\left({52}^{\circ}\right)}}}</m>.</p>
+<p>
+  <m>\displaystyle{184}\frac{{\sin{{\left({45}^{\circ}\right)}}}}{{\sin{{\left({52}^{\circ}\right)}}}}={b}</m>.</p>
+<p>
+  <m>\displaystyle{165.10897490018}={b}</m></p>
+<p>
+  <m>\displaystyle{165.11}\approx{b}</m></p>
+  </solution>
+</myopenmath>

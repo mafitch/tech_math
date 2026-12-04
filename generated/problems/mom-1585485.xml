@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1585485">
+<statement>
+<image width="16%" pi:generated="problems/images/mom-1585485-1"/>
+<p>The image is not to scale. Round to units.</p>
+<p>What is the volume of this object? <fillin characters="5"/> <m>\displaystyle\text{mm}^{{3}}</m></p>
+
+
+</statement>
+<answer>
+<p><ul><li>298</li></ul></p>
+</answer>
+<solution><p>This object is a frustum of a cone on top of a cylinder.</p>
+<p>
+  Cylinder: <m>\displaystyle\pi{\left(\frac{{4}}{{2}}\right)}^{{2}}{\left({14}\right)}={175.92918860103}</m></p>
+<p>
+  Frustum surfaces are: <m>\displaystyle{B}_{{1}}=\pi\cdot{\left(\frac{{4}}{{2}}\right)}^{{2}}={12.566370614359}</m></p>
+<p>
+  <m>\displaystyle{B}_{{2}}=\pi\cdot{\left(\frac{{10}}{{2}}\right)}^{{2}}={78.539816339745}</m></p>
+<p>
+  Frustum: <m>\displaystyle{3}\frac{{{12.566370614359}+{78.539816339745}+\sqrt{{{\left({12.566370614359}\right)}{\left({78.539816339745}\right)}}}}}{{3}}={122.52211349}</m></p>
+<p>
+  Total: <m>\displaystyle{175.92918860103}+{122.52211349}={298.45130209103}\approx{298}</m>.</p></solution>
+</myopenmath>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="835751">
+<statement>
+<image width="58%" pi:generated="problems/images/mom-835751-1.png"/>
+<p><m>\displaystyle{c}=</m> <fillin characters="7"/> mi</p>
+<p>Round to 2 decimal places.</p>
+
+</statement>
+<answer>
+<p><ul><li>2.27</li></ul></p>
+</answer>
+<solution><p>We know two sides and the angle between them, so we can use the law of cosines to calculate the third side.</p>
+<p>
+  <m>\displaystyle{c}^{{2}}={2.56}^{{2}}+{3.39}^{{2}}-{2}{\left({2.56}\right)}{\left({3.39}\right)}{\cos{{\left({42}^{\circ}\right)}}}</m></p>
+<p>
+  <m>\displaystyle{c}^{{2}}={5.147083893154}</m></p>
+<p>
+  <m>\displaystyle{c}=\sqrt{{{5.147083893154}}}</m></p>
+<p>
+  <m>\displaystyle{c}={2.268718557502}</m></p>
+<p>
+  <m>\displaystyle{c}\approx{2.27}</m></p></solution>
+</myopenmath>

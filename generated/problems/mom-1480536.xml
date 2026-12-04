@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1480536">
+<statement>
+<p>In the model <m>\displaystyle{A}={186.1}{e}^{{{0.0216}{t}}}</m> what is the percent increase or decrease? <fillin characters="6"/></p>
+<p>Note all numbers are scientific measurements; round accordingly.</p>
+
+
+</statement>
+<answer>
+<p><ul><li>2.18</li></ul></p>
+</answer>
+<solution><p>The percent increase/decrease is calculated from <m>\displaystyle{e}^{{0.0216}}\approx{1.0218349687252}</m>. Because this is bigger than 1, this is a percent increase and the result is <m>\displaystyle{1.0218349687252}-{1}={0.02183496872525}\approx{0.0218}</m> and the percent is 2.18<percent/>.</p>
+<p>We round to 3 significant digits because the measurement (exponent) had 3 significant digits.</p></solution>
+</myopenmath>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="835746">
+<statement>
+<p>Solve the triangle</p><image width="58%" pi:generated="problems/images/mom-835746-1.png"/>
+<p><m>\displaystyle\angle{B}</m> is <fillin characters="5"/>    degrees
+  </p>
+<p>
+  <m>\displaystyle{a}=</m> <fillin characters="5"/>   
+  </p>
+<p>
+  <m>\displaystyle{c}=</m> <fillin characters="5"/>   
+</p>
+<p>Round to 2 decimal places.</p>
+
+
+</statement>
+<answer>
+<p><ul><li>66</li><li>17.17</li><li>23.8</li></ul></p>
+</answer>
+<solution><p>We want to know the length of a side opposite a known angle. The law of sines could help. However, we do not yet know the angle across from the known side.</p>
+<p>We calculate that using the known measures of the other two angles. <m>\displaystyle{180}^{\circ}-{43}^{\circ}-{71}^{\circ}={66}^{\circ}</m>.</p>
+<p>Now we can use law of sines to calculate the desired side length.</p>
+<p>
+  <m>\displaystyle\frac{{\sin{{\left({43}^{\circ}\right)}}}}{{a}}=\frac{{\sin{{\left({66}^{\circ}\right)}}}}{{23}}</m>.</p>
+<p>
+  <m>\displaystyle{23}{\sin{{\left({43}^{\circ}\right)}}}={a}{\sin{{\left({66}^{\circ}\right)}}}</m>.</p>
+<p>
+  <m>\displaystyle{23}\frac{{\sin{{\left({43}^{\circ}\right)}}}}{{\sin{{\left({66}^{\circ}\right)}}}}={a}</m>.</p>
+<p>
+  <m>\displaystyle{17.170423376539}={a}</m></p>
+<p>
+  <m>\displaystyle{17.17}\approx{a}</m></p>
+<p><m>\displaystyle\frac{{\sin{{\left({71}^{\circ}\right)}}}}{{c}}=\frac{{\sin{{\left({66}^{\circ}\right)}}}}{{23}}</m>.</p>
+<p>
+  <m>\displaystyle{23}{\sin{{\left({71}^{\circ}\right)}}}={c}{\sin{{\left({66}^{\circ}\right)}}}</m>.</p>
+<p>
+  <m>\displaystyle{23}\frac{{\sin{{\left({71}^{\circ}\right)}}}}{{\sin{{\left({66}^{\circ}\right)}}}}={c}</m>.</p>
+<p>
+  <m>\displaystyle{23.804975501605}={c}</m></p>
+<p>
+  <m>\displaystyle{23.8}\approx{c}</m></p></solution>
+</myopenmath>

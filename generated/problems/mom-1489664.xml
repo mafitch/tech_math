@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1489664">
+<statement>
+<p>A triangle has sides with lengths <m>\displaystyle{a}={6.00}</m>, <m>\displaystyle{b}={9.19}</m>, and <m>\displaystyle{c}={8.08}</m>. Calculate all of the angles of this triangle.</p>
+<p><m>\displaystyle{A}\approx</m> <fillin characters="4"/> (across from side of length <m>\displaystyle{a}={6.00}</m>)</p>
+<p>
+  <m>\displaystyle{B}\approx</m> <fillin characters="4"/> (across from side of length <m>\displaystyle{b}={9.19}</m>)</p>
+<p>
+  <m>\displaystyle{C}\approx</m> <fillin characters="4"/> (across from side of length <m>\displaystyle{c}={8.08}</m>)</p>
+<p>Round to two decimal places.</p>
+
+
+</statement>
+<answer>
+<p><ul><li>40.01</li><li>80</li><li>55.32</li></ul></p>
+</answer>
+<solution><p>Because we have all three sides, we can use the law of cosines for the first angle.</p>
+<p><m>\displaystyle{6}^{{2}}={9.19}^{{2}}+{8.08}^{{2}}-{2}{\left({9.19}\right)}{\left({8.08}\right)}{\cos{{\left({A}\right)}}}</m></p>
+<p><m>\displaystyle{36}={84.4561}+{65.2864}-{148.5104}{\cos{{\left({A}\right)}}}</m></p>
+<p><m>\displaystyle-{113.7425}=-{148.5104}{\cos{{\left({A}\right)}}}</m></p>
+<p><m>\displaystyle{0.76588912291664}={\cos{{\left({A}\right)}}}</m></p>
+<p><m>\displaystyle{A}={40.013842692389}={40.01}</m>.</p>
+<p>For a second angle, we can use the shorter law of sines.</p>
+<p><m>\displaystyle\frac{{\sin{{\left({40.013842692389}\right)}}}}{{6.00}}=\frac{{\sin{{\left({B}\right)}}}}{{9.19}}</m></p>
+<p><m>\displaystyle{1.1270154182456}={\sin{{\left({B}\right)}}}</m></p>
+<p><m>\displaystyle{B}={\arcsin{{\left({1.1270154182456}\right)}}}</m></p>
+<p><m>\displaystyle{B}={80.003976609717}\approx{80}</m></p>
+<p>The third angle we can calculate using the angle sum property.</p>
+<p><m>\displaystyle{40.013842692389}+{80.003976609717}+{C}={180}^{\circ}</m></p>
+<p><m>\displaystyle{C}={55.319865923189}\approx{55.32}</m></p>
+</solution>
+</myopenmath>

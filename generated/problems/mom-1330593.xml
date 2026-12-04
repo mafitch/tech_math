@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1330593">
+<statement>
+<p>What is the total resistance of the circuit shown below which contains three resistors in parallel with resistance values of <m>\displaystyle{R}_{{1}}={43}</m> Ω, <m>\displaystyle{R}_{{3}}={94}</m> Ω, <m>\displaystyle{R}_{{3}}={16}</m> Ω.?</p>
+<image width="44%" pi:generated="problems/images/mom-1330593-1"/>
+<p>Round your answer to two decimal places, filling in with zeros as needed.</p>
+<p>To enter the unit, click the "vars" tab and select the appropriate unit.</p>
+<p><m>{R}_{T}</m> = <fillin characters="5"/> unit<fillin characters="5"/>  
+</p>
+
+</statement>
+<answer>
+<p><ul><li>10.37</li><li><m>\displaystyle\Omega</m></li></ul></p>
+</answer>
+<solution><p><m>\displaystyle\frac{{1}}{{R}_{{T}}}=\frac{{1}}{{{43}}}+\frac{{1}}{{94}}+\frac{{1}}{{16}}</m></p>
+<p>
+  <m>\displaystyle\frac{{1}}{{R}_{{T}}}={0.096394111825829}</m></p>
+<p>
+  <m>\displaystyle{R}_{{T}}=\frac{{1}}{{0.096394111825829}}</m></p>
+<p>
+  <m>\displaystyle{R}_{{T}}={10.374077638755}</m></p>
+<p>
+  <m>\displaystyle{R}_{{T}}\approx{10.37}</m></p></solution>
+</myopenmath>

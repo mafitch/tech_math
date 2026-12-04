@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="899333">
+<statement>
+<p>A triangular parcel of land has sides of lengths <m>\displaystyle{360}.</m> feet, <m>\displaystyle{860}.</m> feet and <m>\displaystyle{601}</m> feet.</p>
+<p><ol>
+  <li> <p>What is the area of the parcel of land? Round your answer to appropriate significant digits. </p>
+<p>
+    Area = <fillin characters="20"/>    <m>\displaystyle\text{ft}^{{2}}</m></p></li>
+  <li><p> If land is valued at <dollar/>1700 per acre (1 acre is 43,560 <m>\displaystyle\text{ft}^{{2}}</m> ), what is the value of the parcel of land? Base on rounded area. Round your value to the nearest dollar. </p>
+<p>
+    value =<dollar/> <fillin characters="20"/>   </p></li>
+</ol></p>
+
+
+</statement>
+<answer>
+<p><ul><li>89000</li><li>3473</li></ul></p>
+</answer>
+<solution><p>Because we know the three side lengths we can use Hero's formula.</p>
+<p>
+  The semi-perimiter is <m>\displaystyle\frac{{{360}+{860}+{601}}}{{2}}={910.5}</m>.</p>
+<p>
+  The area is <m>\displaystyle\sqrt{{{910.5}{\left({910.5}-{360}\right)}{\left({910.5}-{860}\right)}{\left({910.5}-{601}\right)}}}={88510.471131598}\approx{89000}</m>.</p>
+<p>We need to conver units before calculating the value.</p>
+<p>
+  <m>\displaystyle\frac{{89000}}{{43560}}={2.0431588613407}</m> acres.</p>
+<p>
+  <m>\displaystyle{2.0431588613407}\times{1700}\approx{3473}</m>.</p></solution>
+</myopenmath>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1553724">
+<statement>
+<p>Pressure change with respect to altitude can be modeled as</p>
+<p>
+  <m>\displaystyle{P}={1013.25}\ \text{ mbar }\ -\frac{{{11.11}\ \text{ mbar}}}{{{100}\ \text{ m}}}{h}</m></p>
+<p>
+  where</p>
+<p>
+  <m>\displaystyle{P}</m> is the resulting atmospheric pressure.</p>
+<p>
+  <m>\displaystyle{h}</m> is the altitude mean sea level.</p>
+<p>This is a linear model.</p>
+<p>
+  What is the shift (y-intercept)? <fillin characters="7"/></p>
+<p>
+  What is the ratio (slope)? <fillin characters="7"/>   </p>
+<p>
+  What are the units for <m>\displaystyle{h}</m>? </p>
+<p><ol style="list-style-type:upper-alpha"><li>mbar</li> 
+<li>meters per mbar</li> 
+<li>meters</li> 
+<li>mbar per meter</li> 
+</ol></p>
+<p>
+  What are the units for <m>\displaystyle{P}</m>? </p>
+<p><ol style="list-style-type:upper-alpha"><li>meters</li> 
+<li>mbar per meter</li> 
+<li>mbar</li> 
+<li>meters per mbar</li> 
+</ol></p>
+
+
+</statement>
+<answer>
+<p><ul><li>1013.25</li><li>-0.1111</li><li>C: meters</li><li>C: mbar</li></ul></p>
+</answer>
+<solution><p>The shift (y-intercept) is the value at an elevation of 0 MSL, which means it is the 1013.25 mbar.</p>
+<p>The ratio (slope) is <m>\displaystyle\frac{{{11.11}\ \text{ mbar}}}{{{100}\ \text{ m}}}</m>.</p>
+<p>The units for h must match the denominator of the ratio, so they divide out. Units are meters.</p>
+<p>The units for P must match the shift (y-intercept) because that is what will be on the right. Units are mbar.</p></solution>
+</myopenmath>

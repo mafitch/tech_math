@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1594012">
+<statement>
+<p>Consider the compound interest model: <m>\displaystyle{A}={6200}{\left({1}+\frac{{0.0419}}{{12}}\right)}^{{{12}{t}}}</m></p>
+<p>
+  where <m>\displaystyle{t}</m> is in years and interest is compounded monthly.</p>
+<p>What is the initial amount? <fillin characters="6"/></p>
+<p>
+  What is the annual percent yield (annual percent increase)? <fillin characters="6"/></p>
+
+
+</statement>
+<answer>
+<p><ul><li>6200</li><li>4.2714093857369</li></ul></p>
+</answer>
+<solution><p>The initial amount is the coefficient 6200, because when <m>\displaystyle{t}={0}</m> the other factor is just one.</p>
+<p>To calculate the annual percent increase we need to convert to the form <m>\displaystyle{\left({1}+{p}\right)}^{{t}}</m>. We can do this by <m>\displaystyle{\left({1}+\frac{{0.0419}}{{12}}\right)}^{{{12}{t}}}={\left({\left({1}+\frac{{0.0419}}{{12}}\right)}^{{{12}}}\right)}^{{t}}={1.0427140938574}^{{t}}</m>. Thus the percent increase is <m>\displaystyle{1.0427140938574}-{1}={0.042714093857369}</m> which in percent form is <m>\displaystyle{100}{\left({0.042714093857369}\right)}={4.2714093857369}\%</m>.</p></solution>
+</myopenmath>

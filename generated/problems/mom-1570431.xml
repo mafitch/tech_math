@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1570431">
+<statement>
+<p>
+Solve the following system.</p>
+<p>
+<m>\displaystyle{\left.\begin{array}{ccccc} {y}\amp+\amp{5}{z}\amp=\amp-{1}\\{2}{y}\amp-\amp{2}{z}\amp=\amp-{3}\end{array}\right.}</m></p>
+<p>
+Solution: <fillin characters="3"/> </p>
+<p>
+  </p>
+<p>
+Enter your answers as integers or reduced fractions.
+</p>
+</statement>
+<answer>
+<p><ul><li><m>\displaystyle{\left(-\frac{{17}}{{12}},\frac{{1}}{{12}}\right)}</m></li></ul></p>
+</answer>
+<solution><p>To solve with elimination, we need to get opposite coefficients on one variable. In this case, notice that the <m>\displaystyle{x}</m> does not have a coefficient in the first equation (it's coefficient is <m>\displaystyle{1}</m>). So to get opposite coefficients we can multiply the first equation by <m>\displaystyle-{2}</m>:</p>
+<p>
+<m>\displaystyle-{2}\cdot{\left({x}+{5}{y}=-{1}\right)}</m> </p>
+<p>
+  <m>\displaystyle-{2}{x}-{10}{y}={2}</m></p>
+<p>
+Here is our updated system:</p>
+<p>
+<m>\displaystyle-{2}{x}-{10}{y}={2}</m></p>
+<p>
+  <m>\displaystyle{2}{x}-{2}{y}=-{3}</m></p>
+<p>
+The next step is to add the equations together. The <m>\displaystyle{x}</m> terms cancel and we are left with:</p>
+<p>
+<m>\displaystyle-{12}{y}=-{1}</m></p>
+<p>
+Solving for <m>\displaystyle{y}</m> we get:</p>
+<p>
+<m>\displaystyle{y}=-\frac{{1}}{{-{{12}}}}=\frac{{1}}{{12}}</m></p>
+<p>
+Now that we know <m>\displaystyle{y}</m>, we can plug into the one of the original equations to find <m>\displaystyle{x}</m>. Let's use the first equation:</p>
+<p>
+<m>\displaystyle{x}+{5}\cdot{\left(\frac{{1}}{{12}}\right)}=-{1}</m></p>
+<p>
+  <m>\displaystyle{x}=-{1}-{5}\cdot{\left(\frac{{1}}{{12}}\right)}=-\frac{{17}}{{12}}</m></p>
+<p>
+So the solution is <m>\displaystyle{\left(-\frac{{17}}{{12}},\frac{{1}}{{12}}\right)}</m>.</p></solution>
+</myopenmath>

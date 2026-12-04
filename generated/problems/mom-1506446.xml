@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1506446">
+<statement>
+<p>Pilot training requires ground school and flight time. Suppose ground school costs <dollar/>702 and flight training costs an average of <dollar/>323 per hour.</p>
+<p>Write an expression for the total cost of training with <m>\displaystyle{t}</m> as the variable for time. <fillin characters="20"/>  
+</p>
+<p>If it takes 61 hours, what is the total cost of training? <fillin characters="20"/></p>
+
+</statement>
+<answer>
+<p><ul><li><m>\displaystyle{702}+{323}{t}</m></li><li>20405</li></ul></p>
+</answer>
+<solution><p>The total cost is ground school plus flight training costs: <m>\displaystyle{c}=\${702}+\frac{{\${323}}}{\text{hr}}{t}</m>.</p>
+<p>The total cost for 61 hours is: <m>\displaystyle{c}=\${702}+{\left(\frac{{\${323}}}{\text{hr}}\right)}{\left({61}\ \text{ hrs}\right)}=\${20405}</m>.</p></solution>
+</myopenmath>

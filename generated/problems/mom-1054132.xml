@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1054132">
+<statement>
+<p>
+A native wolf species has been reintroduced into a national forest.  Originally 250 wolves were transplanted, and after 3 years the population had grown to 785 wolves.  If the population grows exponentially according to the formula <m>\displaystyle{P}_{{t}}={P}_{{{0}}}{\left({1}+{r}\right)}^{{t}}</m>.</p>
+<p>
+(a) Find the growth rate.  Round your answer to the nearest tenth of a percent.</p>
+<p>
+r = <fillin characters="6"/><percent/></p>
+<p>
+(b) If this trend continues, how many wolves will there be in ten years?</p>
+<p>
+<fillin characters="6"/> wolves</p>
+<p>
+(c) If this trend continues, how long will it take for the population to grow to 1000 wolves?  Round your answer to the nearest tenth of a year.</p>
+<p>
+<fillin characters="6"/> years</p>
+</statement>
+<answer>
+<p><ul><li>46.4</li><li>11334</li><li>3.6</li></ul></p>
+</answer>
+<solution><p>Based on the information given</p>
+<p>
+  <m>\displaystyle{785}={250}{\left({1}+{r}\right)}^{{3}}</m>.</p>
+<p>
+  <m>\displaystyle\frac{{785}}{{250}}={\left({1}+{r}\right)}^{{3}}</m>.</p>
+<p>
+  <m>\displaystyle{\left(\frac{{785}}{{250}}\right)}^{{\frac{{1}}{{3}}}}={1}+{r}</m>.</p>
+<p>
+  <m>\displaystyle{\left(\frac{{785}}{{250}}\right)}^{{\frac{{1}}{{3}}}}-{1}={r}</m>.</p>
+<p>
+  <m>\displaystyle{r}={46.434435050312}</m></p>
+<p>
+  <m>\displaystyle{r}\approx{46.4}</m></p>
+<p>The amount after 10 years is </p>
+<p>
+  <m>\displaystyle{P}{\left({10}\right)}={250}{\left({1.4643443505031}\right)}^{{{10}}}</m></p>
+<p>
+  <m>\displaystyle{P}{\left({10}\right)}={11333.711903203}</m></p>
+<p>
+  <m>\displaystyle{P}{\left({10}\right)}\approx{11334}</m></p>
+<p>To find how long until the population reaches 1000 wolves, we solve the following.</p>
+<p>
+  <m>\displaystyle{1000}={250}{\left({1.4643443505031}\right)}^{{t}}</m></p>
+<p>
+  <m>\displaystyle\frac{{1000}}{{250}}={1.4643443505031}^{{t}}</m></p>
+<p>
+  <m>\displaystyle{\ln{{\left(\frac{{1000}}{{250}}\right)}}}={\ln{{\left({1.4643443505031}^{{t}}\right)}}}</m></p>
+<p>
+  <m>\displaystyle{\ln{{\left(\frac{{1000}}{{250}}\right)}}}={t}{\ln{{\left({1.4643443505031}\right)}}}</m></p>
+<p>
+  <m>\displaystyle\frac{{\ln{{\left(\frac{{1000}}{{250}}\right)}}}}{{\ln{{\left({1.4643443505031}\right)}}}}={t}</m></p>
+<p>
+  <m>\displaystyle{3.6}\approx{t}</m>.</p>
+</solution>
+</myopenmath>

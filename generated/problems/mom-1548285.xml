@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1548285">
+<statement>
+<p>Calculate the following and round using sigfigs.</p>
+<p><m>\displaystyle\frac{\pi}{{3}}{\left({1.10}^{{2}}\cdot{5.00}-{0.836}^{{2}}\cdot{3.80}\right)}=</m> <fillin characters="4"/></p>
+
+
+</statement>
+<answer>
+<p><ul><li>3.55</li></ul></p>
+</answer>
+<solution><p>The initial numbers all have 3 sigfigs which the multiplication maintains. This means <m>\displaystyle{\left({1.1}^{{2}}\right)}{\left({5}\right)}={6.05}</m> is precise to 2 decimal places and <m>\displaystyle{\left({0.836}^{{2}}\right)}{\left({3.8}\right)}={2.6558048}</m> is precise to 2 decimal places. Thus after adding we round to 2 decimal places.</p>
+<p>The <m>\displaystyle\frac{\pi}{{3}}</m> is an exact number, so it does not impact the sigfigs.</p>
+</solution>
+</myopenmath>

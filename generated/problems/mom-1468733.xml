@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1468733">
+<statement>
+<p>Solve this system of equations using elimination.</p>
+<p><m>\displaystyle-{x}+{8}{y}=-{21}</m> </p>
+<p>
+  <m>\displaystyle{8}{x}+{6}{y}={28}</m></p>
+<p><fillin characters="8"/></p>
+
+</statement>
+<answer>
+<p><ul><li><m>\displaystyle{\left({5},-{2}\right)}</m></li></ul></p>
+</answer>
+<solution><p>We chose (for no special reason) to use the first equation to eliminate x from the second equation.</p>
+<p>To eliminate we need the scaled version of equation one to have a coefficient of -8. So we scale by <m>\displaystyle-\frac{{8}}{{-{{1}}}}</m>.</p>
+<p><m>\displaystyle-\frac{{{8}}}{{-{{1}}}}{\left(-{1}{x}+{8}{y}\right)}=-\frac{{{8}}}{{-{{1}}}}{\left(-{21}\right)}</m></p>
+<p><m>\displaystyle-{\left({8}\right)}{x}+{64}{y}=-{168}</m></p>
+<p><m>\displaystyle{8}{x}+{6}{y}={28}</m></p>
+<p>Adding these two equations gives us</p>
+<p><m>\displaystyle{70}{y}=-{140}</m></p>
+<p><m>\displaystyle{y}=-\frac{{140}}{{70}}</m></p>
+<p><m>\displaystyle{y}=-{2}</m></p>
+<p>Finally we can substitute this y value into the first equation to solve for x.</p>
+<p><m>\displaystyle-{1}{x}+{8}{\left(-{2}\right)}=-{21}</m></p>
+<p><m>\displaystyle-{1}{x}+{\left(-{16}\right)}=-{21}</m></p>
+<p><m>\displaystyle-{1}{x}=-{21}-{\left(-{16}\right)}</m></p>
+<p><m>\displaystyle-{1}{x}=-{5}</m></p>
+<p><m>\displaystyle{x}=-\frac{{5}}{{-{{1}}}}</m></p>
+<p><m>\displaystyle{x}={5}</m></p>
+<p>Thus the answer is <m>\displaystyle{\left({5},-{2}\right)}</m>.</p>
+</solution>
+</myopenmath>

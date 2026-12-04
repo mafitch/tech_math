@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<myopenmath xmlns:pi="http://pretextbook.org/2020/pretext/internal" id="1486437">
+<statement>
+<p>If a right triangle has legs of length <m>\displaystyle{a}={11}</m> and <m>\displaystyle{b}={23}</m>, what are the angles in degrees</p>
+<p>
+  opposite from side of length <m>\displaystyle{a}={11}</m>: <m>\displaystyle{A}\approx</m> <fillin characters="3"/>° </p>
+<p>
+  opposite from side of length <m>\displaystyle{b}={23}</m>: <m>\displaystyle{B}\approx</m> <fillin characters="3"/>° </p>
+<p>Round to units.</p>
+
+
+</statement>
+<answer>
+<p><ul><li>26</li><li>64</li></ul></p>
+</answer>
+<solution><p>For angle <m>\displaystyle{A}</m> the opposite side has length <m>\displaystyle{a}={11}</m> and the adjacent side has length <m>\displaystyle{b}={23}</m>. The angle is therefore</p>
+<p><m>\displaystyle{A}={\arctan{{\left(\frac{{11}}{{23}}\right)}}}\approx{25.559965171824}^{\circ}\approx{26}</m>.</p>
+<p>For angle <m>\displaystyle{B}</m> the opposite side has length <m>\displaystyle{b}={23}</m> and the adjacent side has length <m>\displaystyle{a}={11}</m>. The angle is therefore</p>
+<p><m>\displaystyle{B}={\arctan{{\left(\frac{{23}}{{11}}\right)}}}\approx{64.440034828176}^{\circ}\approx{64}</m>.</p>
+</solution>
+</myopenmath>
